@@ -2,7 +2,7 @@ Dependencies: ```WriteLogF.java``` and ```DrawAsk.java``` get it [here](https://
 
 **By changing the algorithm, I mean changing ```DrawTheLuigi.java``` because it is the "main" file**.
 
-Download ```DrawTheLuigi.java```, [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar) and change the following files (if you want)
+Download ```DrawTheLuigi.java```, [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar) and change the following lines (if you want)
 
 **Remember to delete** ```package libBezierFiveLines;``` at the top of each file
 
