@@ -1,4 +1,4 @@
-Dependencies: ```WriteLogF.java``` and ```DrawAsk.java``` get it [here](https://github.com/frychicken/PoolTableSimulator/src)
+Dependencies: ```WriteLogF.java``` and ```DrawAsk.java``` get it [here](https://github.com/frychicken/PoolTableSimulator/tree/master/src/libBezierFiveLines)
 
 **By changing the algorithm, I mean changing ```DrawTheLuigi.java``` because it is the "main" file**.
 
