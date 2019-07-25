@@ -1,5 +1,5 @@
 ```java
-	private void checkhash() throws NoSuchAlgorithmException, IOException {
+private void checkhash() throws NoSuchAlgorithmException, IOException {
 		File file[] = new File[4];
 		file[0] = new File(getClass().getResource("1.class").toString());
 		file[1] = new File(getClass().getResource("2.class").toString());
@@ -28,6 +28,24 @@
 			}
 
 		}
+	}
+
+	private String getFileChecksum(MessageDigest digest, File file) throws IOException
+	{
+		FileInputStream fis = new FileInputStream(file);
+		byte[] byteArray = new byte[1024];
+		int bytesCount = 0;
+		while ((bytesCount = fis.read(byteArray)) != -1) {
+			digest.update(byteArray, 0, bytesCount);
+		};
+		fis.close();
+		byte[] bytes = digest.digest();
+		StringBuilder sb = new StringBuilder();
+		for(int i=0; i< bytes.length ;i++)
+		{
+			sb.append(Integer.toString((bytes[i] & 0xff) + 0x100, 16).substring(1));
+		}
+		return sb.toString();
 	}
 
 ```
