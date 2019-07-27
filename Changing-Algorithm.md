@@ -12,7 +12,7 @@ Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/bl
 
 Depends on what function you want to change or to improve.
 
-## Change the projected path (reflection line):
+## Change the reflection line:
 
 ```java
 // calculate the reflection line by finding the length between perpend line and projected line
