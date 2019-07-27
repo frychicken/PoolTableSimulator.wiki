@@ -1,12 +1,18 @@
-Dependencies: ```WriteLogF.java``` and ```DrawAsk.java``` get it [here](https://github.com/frychicken/PoolTableSimulator/tree/master/makeJar)
+Dependencies: [WriteLogF.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/WriteLogF.java) and [DrawAsk.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawAsk.java).
 
 **By changing the algorithm, I mean changing ```DrawTheLuigi.java``` because it is the "main" file**.
 
-Download ```DrawTheLuigi.java```, [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar) and change the following lines (if you want)
+Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawTheLuigi.java), [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar).
 
-**Remember to delete** ```package libBezierFiveLines;``` at the top of each file
+**Remember to delete** ```package libBezierFiveLines;``` at the top of each file (if the file contains it).
 
-change the projected path (reflection line):
+**Note:** Changing the algorithm will result in hash-mismatched error when running the program, which is not gonna affect the program. Hash-checking is there just to check if there is any modifications to the program.
+
+# What to change?
+
+Depends on what function you want to change or to improve.
+
+## Change the projected path (reflection line):
 
 ```java
 // calculate the reflection line by finding the length between perpend line and projected line
@@ -73,7 +79,7 @@ change the projected path (reflection line):
 	}
 ```
 
-change ball and cue moving logic
+## Change ball and cue moving logic
 
 ```java
 
@@ -109,7 +115,7 @@ change ball and cue moving logic
 
 
 
-Change paint() 
+## Change paint() 
 
 ```java
 public void paint(Graphics g) {
@@ -130,6 +136,50 @@ public void paint(Graphics g) {
 
 ```
 
-After changing, run ```Customizer.jar```
+## Change how the cue is generated
 
-choose ```DrawTheLuigi.java``` and ```PoolSimulator.jar```
+```java
+
+	//draw the cue using bunch of lines instead of rect because rect cant rotate
+	private void drawStick(Graphics g) {
+		// using the same slope as the path of the ball to the curve 
+		stick_sx = (int) (((stick_cy-395)*(400-toX))/Math.abs(400-toY)) + 395;
+		g.setColor(Color.ORANGE);
+		for (int i=0; i< 5; i++)
+			g.drawLine(stick_sx +i, stick_cy+i,  getCueX() + 395+i, stick_cy + 200+i);
+
+	}
+
+
+```
+
+## Change how the curve is generated
+
+```java
+
+	// draw the curve using lines
+	private void drawCurve(Graphics g) {
+		Graphics2D g2 = (Graphics2D) g; 
+		double i =top; 
+		double j =bottom;
+		g.setColor(Color.MAGENTA);
+		// generate the curve by generating bunch of line; each line is i and j distance from each other
+		while (i <bottom && j>top) {
+
+			g2.draw( new Line2D.Double( ((-1)*(halfw*(i-400)/h) + 200+(-1)*(w/2-200))  ,(i+=DrawAsk.dis) , ((halfw*(j-400)/h)+400+(400-(200+(-1)*(w/2-200))))   , 	(j-=DrawAsk.dis) ));
+			count ++;
+		}
+		//count number of lines
+		g.setColor(Color.BLUE); 
+		g.drawString("Number of Lines: "+count, 10, 45);
+		count = 0;
+
+	}
+
+```
+
+After changing, run ```Customizer.jar```;
+
+Choose ```DrawTheLuigi.java``` and ```PoolSimulator.jar```;
+
+Next steps are essentially knowing java commands ([Read more](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html)): ```jar uf``` and ```javac ```, leave as it if you don't understand. 
