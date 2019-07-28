@@ -186,10 +186,10 @@ from
 
 ```java
 
-	public void clickg() {
+	protected void clickg() {
 		System.out.println("Clicked g");
 		wl.writeLog("Clicked g");
-		DrawTheLuigi.ball_go = true;
+		ball_go = true;
 		DrawTheLuigi.timer.start();
 	}
 
@@ -198,10 +198,10 @@ from
 to
 
 ```java
-         public void clickg(){
-		DrawTheLuigi.toggle_perl = !DrawTheLuigi.toggle_perl;
-		System.out.println("Clicked d makes debug mode = " + DrawTheLuigi.toggle_perl);
-		wl.writeLog("Clicked d makes debug mode = "+ DrawTheLuigi.toggle_perl);
+         protected void clickg(){
+		toggle_perl = !toggle_perl;
+		System.out.println("Clicked d makes debug mode = " + toggle_perl);
+		wl.writeLog("Clicked d makes debug mode = "+ toggle_perl);
        }
 
 ```
