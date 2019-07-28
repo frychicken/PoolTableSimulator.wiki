@@ -12,7 +12,7 @@ Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/bl
 
 Depends on what function you want to change or to improve.
 
-## Change the reflection line:
+## Change the reflection line (DrawTheLuigi.java):
 
 ```java
 // calculate the reflection line by finding the length between perpend line and projected line
@@ -79,7 +79,7 @@ Depends on what function you want to change or to improve.
 	}
 ```
 
-## Change ball and cue moving logic
+## Change ball and cue moving logic (DrawTheLuigi.java)
 
 ```java
 
@@ -115,7 +115,7 @@ Depends on what function you want to change or to improve.
 
 
 
-## Change paint() 
+## Change paint() (DrawTheLuigi.java)
 
 ```java
 public void paint(Graphics g) {
@@ -136,7 +136,7 @@ public void paint(Graphics g) {
 
 ```
 
-## Change how the cue is generated
+## Change how the cue is generated (DrawTheLuigi.java)
 
 ```java
 
@@ -153,7 +153,7 @@ public void paint(Graphics g) {
 
 ```
 
-## Change how the curve is generated
+## Change how the curve is generated (DrawTheLuigi.java)
 
 ```java
 
@@ -177,6 +177,37 @@ public void paint(Graphics g) {
 	}
 
 ```
+
+## Example of Remapping the on-screen buttons (FunctionsLol.java)
+
+When you click g, instead of starting the ball's animation, the program will turn on debug mode.
+
+from
+
+```java
+
+	public void clickg() {
+		System.out.println("Clicked g");
+		wl.writeLog("Clicked g");
+		DrawTheLuigi.ball_go = true;
+		DrawTheLuigi.timer.start();
+	}
+
+```
+
+to
+
+```java
+         public void clickg(){
+		DrawTheLuigi.toggle_perl = !DrawTheLuigi.toggle_perl;
+		System.out.println("Clicked d makes debug mode = " + DrawTheLuigi.toggle_perl);
+		wl.writeLog("Clicked d makes debug mode = "+ DrawTheLuigi.toggle_perl);
+       }
+
+```
+
+Open ```Customizier.jar```, change the argument to: ```jar uf PoolSimulator.jar FunctionsLol.class```
+___________________________________________________________________________
 
 After changing, run ```Customizer.jar```;
 
