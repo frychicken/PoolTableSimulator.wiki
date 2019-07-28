@@ -1,6 +1,6 @@
-Dependencies: [WriteLogF.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/WriteLogF.java) and [DrawAsk.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawAsk.java).
+Dependencies: [WriteLogF.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/WriteLogF.java), [DrawAsk.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawAsk.java) and [FunctionsLol.java](https://github.com/frychicken/PoolTableSimulator/tree/master/makeJar/FunctionsLol.java)
 
-**By changing the algorithm, I mean changing ```DrawTheLuigi.java``` because it is the "main" file**.
+**Changing ```DrawTheLuigi.java``` is recommended because it is the "main" file**. But you can change whatever you want, just make sure you know what you are doing.
 
 Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawTheLuigi.java), [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar).
 
