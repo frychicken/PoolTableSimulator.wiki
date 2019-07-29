@@ -1,12 +1,12 @@
-Dependencies: [WriteLogF.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/WriteLogF.java), [DrawAsk.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawAsk.java) and [FunctionsLol.java](https://github.com/frychicken/PoolTableSimulator/tree/master/makeJar/FunctionsLol.java)
+Dependencies: [WriteLogF.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/WriteLogF.java) (to write log), [DrawAsk.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawAsk.java) (set-up screen) and [FunctionsLol.java](https://github.com/frychicken/PoolTableSimulator/tree/master/makeJar/FunctionsLol.java) (contains functions used by both DrawAsk and DrawTheLuigi).
 
-**Changing ```DrawTheLuigi.java``` is recommended because it is the "main" file**. But you can change whatever you want, just make sure you know what you are doing.
+**Changing ```DrawTheLuigi.java``` is recommended because it is the "main" file where all the calculations take place**; however, you can change whatever you want, just make sure you know what you are doing.
 
 Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/blob/master/makeJar/DrawTheLuigi.java), [Customizer.jar](https://github.com/frychicken/PoolTableSimulator/blob/master/Customize/Customizer.jar).
 
-**Remember to delete** ```package libBezierFiveLines;``` at the top of each file (if the file contains it).
+**Remember to delete** ```package libBezierFiveLines;``` at the top of each java file (if the file contains it).
 
-**Note:** Changing the algorithm will result in hash-mismatched error when running the program, which is not gonna affect the program. Hash-checking is there just to check if there is any modifications to the program.
+**Note:** Changing the algorithm will result in hash-mismatched error when running the program, which is not gonna affect the program. Hash-checking is there just to check if there is any modification to the program.
 
 # What to change?
 
@@ -213,4 +213,4 @@ After changing, run ```Customizer.jar```;
 
 Choose ```DrawTheLuigi.java``` and ```PoolSimulator.jar```;
 
-Next steps are essentially knowing java commands ([Read more](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html)): ```jar uf``` and ```javac ```, leave as it if you don't understand. 
+Next steps are essentially knowing java commands: [Javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html) and [jar uf](https://docs.oracle.com/javase/tutorial/deployment/jar/update.html), leave as it if you don't understand. 
