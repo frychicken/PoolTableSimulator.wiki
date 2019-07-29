@@ -206,11 +206,7 @@ to
 
 ```
 
-Open ```Customizier.jar```, change the argument to: ```jar uf PoolSimulator.jar FunctionsLol.class```
+Open ```Customizier.jar```, change the second argument to: ```jar uf PoolSimulator.jar FunctionsLol.class```
 ___________________________________________________________________________
-
-After changing, run ```Customizer.jar```;
-
-Choose ```DrawTheLuigi.java``` and ```PoolSimulator.jar```;
 
 Next steps are essentially knowing java commands: [Javac](https://docs.oracle.com/javase/7/docs/technotes/tools/windows/javac.html) and [jar uf](https://docs.oracle.com/javase/tutorial/deployment/jar/update.html), leave as it if you don't understand. 
