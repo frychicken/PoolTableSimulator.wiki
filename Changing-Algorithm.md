@@ -6,6 +6,8 @@ Download [DrawTheLuigi.java](https://github.com/frychicken/PoolTableSimulator/bl
 
 **Remember to delete** ```package libBezierFiveLines;``` at the top of each java file (if the file contains it).
 
+**Remember to put all your files in the same folder/directory as Customizer.jar**
+
 **Note:** Changing the algorithm will result in hash-mismatched error when running the program, which is not gonna affect the program. Hash-checking is there just to check if there is any modification to the program.
 
 # What to change?
