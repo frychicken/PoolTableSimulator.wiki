@@ -3,7 +3,7 @@ This program’s purpose is to create a pool table simulation (not just any typi
 
 Generate the curve is simple, using the idea of bezier curve. Yet, calculate the reflection path is quite challenging. I use the slope-line equation to calculate the path of the ball, utilizing x and y of where the ball is placed and x and y of where the ball will be going to. Java, the programming language, conveniently gives you the coordinates of your mouse when the mouse touches the frame. From that, I can calculate the slope of the beginning and ending points (from the origin to the projecting points): dy/dx. 
 
-Using the general equation of a quadratic curve --  y= ax2 + h -- I use “w” as the width of the table and “h” is the length of the parabola and “a” is the slope or how the curve stretches (figure above). Since we don’t know “a” (the slope) and it is, perhaps, the most important component to calculate the reflection path, we have to find “a” in relation to “w” and “h”. So, this is how I solve for “a”:
+Using the general equation of a quadratic curve --  y= ax^2 + h -- I use “w” as the width of the table and “h” is the length of the parabola and “a” is the slope or how the curve stretches (figure above). Since we don’t know “a” (the slope) and it is, perhaps, the most important component to calculate the reflection path, we have to find “a” in relation to “w” and “h”. So, this is how I solve for “a”:
 At x = w/2, y = 0   
  0=a(w/2)^2+h  a=-4h/w^2 
 
