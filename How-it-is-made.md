@@ -1,3 +1,5 @@
+This is originally created in addition to a AP Calculus final project, which is the Luigi's curve table problem. I wrote this to support my research as well as my solution (though not required) even though it took 3 months after the solution is written. 
+
 This program’s purpose is to create a pool table simulation (not just any typical pool table, but the curve pool table), and that, attempt to shoot a ball in such a way that it hits the cushion in the parabolic side and bounces directly back over the same spot from which it began. One of the important components of this parabolic pool table is that the program only accepts the width and height of the parabolic table (because people cannot come up with the quadratic equation from observations of the curve). Therefore, the program has to generate a quadratic equation based on the width and the length of the curve, which then, calculate the slope and the coordinates of the reflection path.
 
 
