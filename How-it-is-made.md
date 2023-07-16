@@ -7,9 +7,12 @@ The purpose of this program is to simulate a unique pool table known as the curv
 
 Generating the curve is a straightforward process, utilizing the concept of a Bezier curve. However, calculating the reflection path poses a more significant challenge. To accomplish this, I employ the slope-line equation, utilizing the x and y coordinates of the ball's current position and the x and y coordinates of its intended destination. Thankfully, Java, the programming language, conveniently provides the mouse's coordinates when it interacts with the frame. Using this information, I can calculate the slope between the initial and projected points by determining the dy/dx ratio.
 
-Using the general equation of a quadratic curve --  y= ax^2 + h -- I use “w” as the width of the table and “h” is the length of the parabola and “a” is the slope or how the curve stretches (figure above). Since we don’t know “a” (the slope) and it is, perhaps, the most important component to calculate the reflection path, we have to find “a” in relation to “w” and “h”. So, this is how I solve for “a”:
-At x = w/2, y = 0   
- 0=a(w/2)^2+h  a=-4h/w^2 
+By utilizing the general equation of a quadratic curve, represented as y = ax^2 + h, I assign the variables as follows: "w" represents the width of the table, "h" represents the length of the parabola, and "a" represents the slope or the degree of curvature. As the slope ("a") plays a crucial role in calculating the reflection path, it is essential to determine its value in relation to "w" and "h". Here's how I solve for "a":
+
+At x = w/2, y = 0
+0 = a(w/2)^2 + h
+Simplifying the equation further, we find:
+a = -4h/w^2
 
 With that aspect clarified, I primarily utilize the slope-line equation to calculate the reflection path. I generate an additional line known as the tangent line, which possesses the same slope as a point on the curve (specifically, the spot where the ball will hit the cushion). From this line, I create another line perpendicular to the tangent line at the point of impact. Applying basic principles of physics, the angle of the reflection path matches that of the projecting path. Consequently, when the angles are equal, the distances between the lines are also equal due to the properties of an equilateral triangle. Solving for the reflection path becomes a straightforward task.
 
